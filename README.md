@@ -12,7 +12,7 @@
 # Kombucha Shelf-Life Failure Investigation
 
 <p align="center">
-  <img src="./Kombucha Fermentation __ Microbial Dynamics, Process Stability, Quality Assurance and Shelf-Life Failure Investigation.png"
+  <img src="./Kombucha Fermentation __  Microbial Dynamics, Process Stability, Quality Assurance and Shelf-Life Failure Investigation.png"
        alt="Kombucha Fermentation, Microbial Dynamics, Process Stability, Quality Assurance and Shelf-Life Failure Investigation"
        width="100%">
 </p>
