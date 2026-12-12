@@ -17,7 +17,6 @@
        width="100%">
 </p>
 
-
 ## Project Overview
 
 This project presents an integrated investigation into the premature shelf-life failure of a hypothetical commercial kombucha beverage.
