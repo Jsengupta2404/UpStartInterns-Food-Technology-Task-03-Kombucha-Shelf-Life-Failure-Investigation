@@ -9,6 +9,15 @@
 
 ---
 
+# Kombucha Shelf-Life Failure Investigation
+
+<p align="center">
+  <img src="Images/Kombucha Fermentation __  Microbial Dynamics, Process Stability, Quality Assurance and Shelf-Life Failure Investigation.png"
+       alt="Kombucha Fermentation, Microbial Dynamics, Process Stability, Quality Assurance and Shelf-Life Failure Investigation"
+       width="100%">
+</p>
+
+
 ## Project Overview
 
 This project presents an integrated investigation into the premature shelf-life failure of a hypothetical commercial kombucha beverage.
@@ -310,20 +319,6 @@ The repository contains the technical report and supporting visual materials.
 3. Kombucha manufacturing process workflow.
 
 ---
-
-## Project Visual Gallery
-
-### 1. Kombucha Fermentation – Microbial Dynamics, Process Stability and Shelf-Life Investigation
-
-![Kombucha Fermentation __  Microbial Dynamics, Process Stability, Quality Assurance and Shelf-Life Failure Investigation](<Images/Kombucha Fermentation __  Microbial Dynamics, Process Stability, Quality Assurance and Shelf-Life Failure Investigation.png>)
-
-### 2. Kombucha Manufacturing Process Flow
-
-![Kombucha Manufacturing Process Flow](<Images/Kombucha Manufacturing Process Flow.png>)
-
-### 3. Kombucha Manufacturing Process Workflow
-
-![Kombucha manufacturing process workflow](<Images/Kombucha manufacturing process workflow.png>)
 
 ## Repository Structure
 
